@@ -34,9 +34,26 @@ const biblioteca = { ...bibliotecaData };
  * @return {boolean|string} - true si se realizó el préstamo, mensaje de error si no
  */
 function prestarLibro(idLibro, idEstudiante, fechaPrestamo) {
-  // Tu código aquí
+  const libro = findBookById(idLibro);
+  if (!libro) return "Error: Libro no encontrado.";
+  if (!libro.disponible) return "Error: Libro no disponible para préstamo.";
+
+  const estudiante = findStudentById(idEstudiante);
+  if (!estudiante) return "Error: Estudiante no encontrado.";
+  
+  libro.disponible = false;
+  estudiante.librosActuales.push({ libro: libro.id });
+  libro.prestamos.push({ estudiante: estudiante.nombre, fechaPrestamo, fechaDevolucion: null });
+  return true;
+  }
+
+function findBookById(id) {
+  return biblioteca.libros.find(libro => libro.id === id);
 }
 
+function findStudentById(id) {
+  return biblioteca.estudiantes.find(estudiante => estudiante.id === id);
+}
 
 /**
  * 2. Función para buscar libros
@@ -48,20 +65,22 @@ function prestarLibro(idLibro, idEstudiante, fechaPrestamo) {
  * @return {array} - Array con los libros que cumplen los criterios
  */
 function buscarLibros(criterios) {
-  // Tu código aquí
-  // Ejemplo de criterios: {titulo: "javascript", disponible: true}
+  return biblioteca.libros.filter(libro => {
+    for (let key in criterios) {
+      if (libro[key] !== criterios[key]) {
+        return false;
+      }
+    }
+    return true;
+  });
 }
-
 
 // ALGUNOS CASOS DE PRUEBA
 // Descomentar para probar tu implementación
 
-/*
 console.log("Probando préstamo de libro:");
-console.log(prestarLibro(1, 3, "2025-09-13"));
+console.log(prestarLibro(2, 3, "2025-09-13"));
 
 console.log("\nBuscando libros de programación disponibles:");
 console.log(buscarLibros({categoria: "Programación", disponible: true}));
-
-*/
 

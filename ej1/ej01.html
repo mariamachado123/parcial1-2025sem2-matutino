@@ -9,19 +9,134 @@
 </head>
 
 <body>
-    <h1>Ejercicio 01</h1>
-    <p>
-        Replicar la composición de ej_01_referencia.jpg lo más fiel posible,
-        respetando tipografías, tamaños, colores, espaciados y
-        alineaciones de cada sección. En /assets se encuentran las imágenes a usar
-        y en textos.md todo el contenido del menú. La entrega debe resolverse solo con
-        HTML + CSS (sin frameworks/JS).
-    </p>
-    <p>
-        La fuente a utilizar (Rufina Bold) ya ha sido descargada y agregada en
-        /assets/fonts, y se encuentra referenciada en el archivo ej01.css.
-        Solo deben aplicarla donde corresponda.
-    </p>
+    <div class="header">
+        <div class="header-left">
+            <div class="header-title">Los Pollos Hermanos</div>
+            <div class="header-subtitle">El sabor que hace que hasta Heisenberg se saque el sombrero.</div>
+        </div>
+        <div class="header-right">
+            <img class="header-logo" src="./assets/los_pollos_hermanos.png" alt="Logo Los Pollos Hermanos">
+        </div>
+    </div>
+    <div class="menu-section">
+        <h1 class="section-title">Entradas</h1>
+        <h3 class="subtitle">El primer paso a la adicción</h3>
+                <div class="menu-container">
+            <img class="menu-img" src="./assets/better_call_saul.png" alt="Gustavo Fring">
+            <div class="items">
+                <div class="menu-item">
+                    <div class="item-header">
+                        <div class="price-row">
+                            <span class="price">$20</span>
+                        </div>
+                        <span class="dotted"></span>
+                        <h2>Alitas de Crystal Meth</h2>
+                    </div>
+                    <p>Crujientes y adictivas, servidas con una salsa "azul" de la casa.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <div class="price-row">
+                            <span class="price">$28</span>
+                        </div>
+                        <span class="dotted"></span>
+                        <h2>Nachos Salamanca</h2>
+                    </div>
+                    <p>Se comen rápido, pero con cuidado... siempre hay consecuencias.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <div class="price-row">
+                            <span class="price">$12</span>
+                        </div>
+                        <span class="dotted"></span>
+                        <h2>Guacamole Better Call Saul</h2>
+                    </div>
+                    <p>Ideal para empezar la velada con una defensa impecable.<p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="menu-section">
+        <h1 class="section-title">Platos Principales</h1>
+        <h3 class="subtitle">La verdadera 'cocina' de Los Pollos Hermanos</h3>
+        <div class="menu-container reverse">
+            <div class="items">
+                <div class="menu-item">
+                    <div class="item-header">
+                        <div class="price-row">
+                            <span class="price">$20</span>
+                        </div>
+                        <span class="dotted"></span>
+                        <h2>Pollo a la Gus Fring</h2>
+                    </div>
+                    <p>Perfecto, impecable, sin una sola falla.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <div class="price-row">
+                            <span class="price">$22</span>
+                        </div>
+                        <span class="dotted"></span>
+                        <h2>Ribs al estilo Heisenberg</h2>
+                    </div>
+                    <p>Tan intensas que parecen cocinadas en un laboratorio de química.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <div class="price-row">
+                            <span class="price">$20</span>
+                        </div>
+                        <span class="dotted"></span>
+                        <h2>Steak "Say My Name"</h2>
+                    </div>
+                    <p>Jugoso, potente y servido con respeto absoluto.</p>
+                </div>
+            </div>
+            <img class="menu-img" src="./assets/walter_white.png" alt="Walter White">
+        </div>
+    </div>
+
+    <div class="menu-section">
+        <h1 class="section-title">Postres & Bebidas</h1>
+        <h3 class="subtitle">Para terminar la jornada como un capo del cartel</h3>
+        <div class="menu-container">
+            <img class="menu-img" src="./assets/gustavo_fring.png" alt="Gustavo Fring">
+            <div class="items">
+                <div class="menu-item">
+                    <div class="item-header">
+                        <div class="price-row">
+                            <span class="price">$40</span>
+                        </div>
+                        <span class="dotted"></span>
+                        <h2>Flan del Desierto</h2>
+                    </div>
+                    <p>Suave, dorado y con un caramelo tan dulce que parece cocinado bajo el sol de Albuquerque.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <div class="price-row">
+                            <span class="price">$30</span>
+                        </div>
+                        <span class="dotted"></span>
+                        <h2>Café Lalo Salamanca</h2>
+                    </div>
+                    <p>Fuerte, con un "golpe" inesperado al final.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <div class="price-row">
+                            <span class="price">$90</span>
+                        </div>
+                        <span class="dotted"></span>
+                        <h2>Whisky Pollos Hermanos</h2>
+                    </div>
+                    <p>Tan suave que hasta Mike se tomaría una después del turno.</p>
+                </div>
+            </div>
+        </div>
+    </div>
 </body>
 
 </html>
